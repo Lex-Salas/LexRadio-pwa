@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+  <!-- LEX RADIO: redirección de la dirección anterior, conservando ruta y preferencias del enlace. -->
+  <script>
+    if (location.hostname === 'www.lexxradio.com' || location.hostname === 'lexxradio.com') {
+      location.replace('https://www.lexradio.com' + location.pathname + location.search + location.hash);
+    }
+  </script>
+  <noscript><meta http-equiv="refresh" content="0;url=https://www.lexradio.com/" /></noscript>
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
   new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -13,7 +20,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>LEX Radio - Tus recuerdos en el presente</title>
   <meta name="description" content="LEX Radio - Tus recuerdos en el presente. Escuchá en vivo música retro, POPSTART, RETROVIBES, LEXTRONICA y más, las 24 horas desde Puerto Jiménez, Costa Rica." />
-  <link rel="canonical" href="https://www.lexxradio.com/" />
+  <link rel="canonical" href="https://www.lexradio.com/" />
   <link rel="manifest" href="manifest.json" />
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="icons/lexradio_32.png"/>
@@ -1554,6 +1561,7 @@
   </style>
 </head>
 <body onload="AOS.init()">
+  <noscript><p>LEX RADIO ahora está en <a href="https://www.lexradio.com/">www.lexradio.com</a>.</p></noscript>
   <div id="offline-banner">📡 Estás desconectado. Algunas funciones pueden no estar disponibles.</div>
 
   <!-- MINI REPRODUCTOR FLOTANTE -->
